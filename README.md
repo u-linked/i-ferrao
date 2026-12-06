@@ -8,6 +8,10 @@ https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-amd64.iso
 https://sourceforge.net/projects/metasploitable/files/latest/download
 
 
+Obs.: utilizando o comando dd a MBR do kali não foi criada corretamente no pendrive e o balenaEtcher corrigiu o boot.
+
+https://etcher.balena.io/
+
 # Principais ferramentas
 
 - medusa
@@ -42,5 +46,3 @@ medusa -h 192.168.0.1 -U ./credentials/common_usr.txt -P ./credentials/common_pw
 enum4linux -a 192.168.0.1 | tee enum4_output.txt (nao utilizou o resultado do comando como exemplo pratico)
 
 medusa -h 192.168.0.1 -U ./credentials/common_usr.txt -P ./credentials/common_pwd.txt -M smbnt -t 6 -T 50
-
-
