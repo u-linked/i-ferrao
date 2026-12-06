@@ -1,6 +1,6 @@
-## instalação do virtualBox no Debian13
+# instalação do virtualBox no Debian13
 
-
+```
 sudo apt update && sudo apt upgrade -y
 
 sudo apt install -y binutils build-essential dkms linux-headers-$(uname -r) make curl gpg
@@ -14,4 +14,4 @@ sudo apt update
 sudo apt install -y virtualbox-7.2
 
 sudo usermod -a -G vboxusers $USER
-
+```
